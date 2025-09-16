@@ -10,6 +10,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: flowchart.qmd
+        text: Flow Chart
       - href: links.qmd
         text: Links
     right:
