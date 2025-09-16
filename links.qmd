@@ -1,5 +1,5 @@
 ---
-title: "My Links"
+title: "Useful Links"
 ---
 
 
@@ -7,6 +7,10 @@ title: "My Links"
 - [Worktribe](https://st-andrews.worktribe.com/index.jx) — Budgets 
 - [Trusted Research Tool](https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/) — Research ethics form
 - [UTREC](https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/) - Ethical funders application form
+
+<a class="btn btn-primary" href="files/Costing_Spreadsheet_21Nov24.xlsm" download>
+  📥 Download Costing Spreadsheet
+</a>
 
 ## Travel
 - [Travel Registration and Risk Assessment](https://www.st-andrews.ac.uk/study-abroad/travel/travelra/home)
@@ -20,19 +24,14 @@ title: "My Links"
 
 <!-- <div class="link-grid"> -->
 
-<!-- <a class="link-card" href="https://example.com" target="_blank"> -->
+<!-- <a class="link-card" href="https://track.toggl.com/projects/8673902/list" target="_blank"> -->
 <!--   <h3>My Blog</h3> -->
 <!--   <p>Articles and tutorials</p> -->
 <!-- </a> -->
 
-<!-- <a class="link-card" href="https://github.com/yourusername" target="_blank"> -->
+<!-- <a class="link-card" href="https://forms.office.com/e/xG2hvKXGSC" target="_blank"> -->
 <!--   <h3>GitHub</h3> -->
 <!--   <p>My projects and code</p> -->
-<!-- </a> -->
-
-<!-- <a class="link-card" href="https://example.com/resume.pdf" target="_blank"> -->
-<!--   <h3>Resume</h3> -->
-<!--   <p>Download my CV</p> -->
 <!-- </a> -->
 
 <!-- </div> -->

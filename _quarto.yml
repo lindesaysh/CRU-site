@@ -17,4 +17,4 @@ website:
 format:
   html:
     theme: flatly     # Bootswatch theme
-    css: styles.css   # (optional extra styling)
+    css: style.css   # (optional extra styling)
