@@ -1,0 +1,38 @@
+---
+title: "My Links"
+---
+
+
+## Setting up a new project:
+- [Worktribe](https://st-andrews.worktribe.com/index.jx) — Budgets 
+- [Trusted Research Tool](https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/) — Research ethics form
+- [UTREC](https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/) - Ethical funders application form
+
+## Travel
+- [Travel Registration and Risk Assessment](https://www.st-andrews.ac.uk/study-abroad/travel/travelra/home)
+- [Oracle](https://fa-evkh-saasfaprod1.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome?_adf.ctrl-state=17dbf0657y_1&_adf.no-new-window-redirect=true&_afrLoop=39287145532206288&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=665&_afrMFDW=1280&_afrMFDH=800&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=144&_afrMFG=0&_afrMFS=0&_afrMFO=0) — Expenses 
+
+## Toggl
+
+- [Toggl](https://track.toggl.com/projects/8673902/list)
+- [Project Form](https://forms.office.com/e/xG2hvKXGSC) - Toggl project setup form
+
+
+<!-- <div class="link-grid"> -->
+
+<!-- <a class="link-card" href="https://example.com" target="_blank"> -->
+<!--   <h3>My Blog</h3> -->
+<!--   <p>Articles and tutorials</p> -->
+<!-- </a> -->
+
+<!-- <a class="link-card" href="https://github.com/yourusername" target="_blank"> -->
+<!--   <h3>GitHub</h3> -->
+<!--   <p>My projects and code</p> -->
+<!-- </a> -->
+
+<!-- <a class="link-card" href="https://example.com/resume.pdf" target="_blank"> -->
+<!--   <h3>Resume</h3> -->
+<!--   <p>Download my CV</p> -->
+<!-- </a> -->
+
+<!-- </div> -->
