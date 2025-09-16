@@ -2,7 +2,7 @@
 title: "Project Flowcharts"
 ---
 
-# Costing/Preparing a Project
+## Costing/Preparing a Project
 
 Click on the boxes to go to the web links for each tool.  The costing spreadsheet takes you to the help page where you can download it if needed. 
 
@@ -39,7 +39,7 @@ flowchart TD
 ```
 
 
-# Project Application Successful
+## Project Application Successful
 
 ```{mermaid} 
 flowchart TD
@@ -47,6 +47,7 @@ flowchart TD
   B --> C[Ensure contracting underway]
   C --> D[Apply for ethical approval if necessary]
 
+  click A "https://st-andrews.worktribe.com/index.jx" "Go to Worktribe"
   click B "https://forms.office.com/e/xG2hvKXGSC" "Go to Project Request Form"
   
     %% 🎨 Define reusable styles (blue palette)

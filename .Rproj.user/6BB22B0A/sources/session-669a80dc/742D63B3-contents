@@ -45,11 +45,11 @@
 }
 
 .btn-primary {
-  background: #7c3aed;
+  background: #2563eb;
   color: white;
 }
 
 .btn-primary:hover {
-  background: #5b21b6;
+  background: #3b82f6;
   color: white;
 }
