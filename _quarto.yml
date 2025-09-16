@@ -3,8 +3,10 @@ project:
   output-dir: docs   # GitHub Pages will serve from /docs
 
 website:
-  title: "CREEM-CRU"
+  title: "CRU Information"
   navbar:
+    logo: images/logo_dark.png
+    logo-href: https://www.creem.st-andrews.ac.uk/
     left:
       - href: index.qmd
         text: Home
