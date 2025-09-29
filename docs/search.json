@@ -18,7 +18,7 @@
     "href": "links.html#travel",
     "title": "Useful Links",
     "section": "Travel",
-    "text": "Travel\n\nTravel Registration and Risk Assessment\nOracle — Expenses"
+    "text": "Travel\n\nTravel Registration and Risk Assessment\nOracle — Expenses\nCREEM travel fund policy"
   },
   {
     "objectID": "links.html#toggl",
@@ -32,14 +32,14 @@
     "href": "flowchart.html",
     "title": "Project Flowcharts",
     "section": "",
-    "text": "Click on the boxes to go to the web links for each tool. The costing spreadsheet takes you to the help page where you can download it if needed.\n\n\n\n\n\nflowchart TD\n  A[Trusted Research Tool] --&gt; H[Check flags]\n  H --&gt; I[Upload TRT document to Worktribe]\n  I --&gt; B[Worktribe] \n  A --&gt; C[Ethical Funder]\n  C --&gt; G[Upload approval to Worktribe]\n  G --&gt; B\n  D[Costing Spreadsheet] --&gt; B\n  B --&gt; E[Submit for Approval]\n  E --&gt; F[RBD Quotation Letter]\n\n  click A \"https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/\" \"Go to TRT\"\n  click B \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click C \"https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/\" \"Go to UTREC\"\n  click D \"files/Costing_Spreadsheet_21Nov24.xlsm\" \"Download spreadsheet\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent\n  class B warning\n  class C accent\n  class D accent\n  class E success"
+    "text": "Click on the boxes to go to the web links for each tool. The costing spreadsheet takes you to the help page where you can download it if needed.\n\n\n\n\n\nflowchart TD\n  A[Trusted Research Tool] --&gt; H[Check flags]\n  H --&gt; I[Upload TRT document to Worktribe]\n  I --&gt; B[Worktribe] \n  A --&gt; C[Ethical Funder]\n  C --&gt; G[Upload approval to Worktribe]\n  G --&gt; B\n  D[CRU Costing Spreadsheet] --&gt; B\n  B --&gt; E[Submit for Approval]\n  E --&gt; F[RBD Quotation Letter]\n\n  click A \"https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/\" \"Go to TRT\"\n  click B \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click C \"https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/\" \"Go to UTREC\"\n  click D \"costingtime.html\" \"Costing Information\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent\n  class B warning\n  class C accent\n  class D accent\n  class E success"
   },
   {
     "objectID": "flowchart.html#costingpreparing-a-project",
     "href": "flowchart.html#costingpreparing-a-project",
     "title": "Project Flowcharts",
     "section": "",
-    "text": "Click on the boxes to go to the web links for each tool. The costing spreadsheet takes you to the help page where you can download it if needed.\n\n\n\n\n\nflowchart TD\n  A[Trusted Research Tool] --&gt; H[Check flags]\n  H --&gt; I[Upload TRT document to Worktribe]\n  I --&gt; B[Worktribe] \n  A --&gt; C[Ethical Funder]\n  C --&gt; G[Upload approval to Worktribe]\n  G --&gt; B\n  D[Costing Spreadsheet] --&gt; B\n  B --&gt; E[Submit for Approval]\n  E --&gt; F[RBD Quotation Letter]\n\n  click A \"https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/\" \"Go to TRT\"\n  click B \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click C \"https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/\" \"Go to UTREC\"\n  click D \"files/Costing_Spreadsheet_21Nov24.xlsm\" \"Download spreadsheet\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent\n  class B warning\n  class C accent\n  class D accent\n  class E success"
+    "text": "Click on the boxes to go to the web links for each tool. The costing spreadsheet takes you to the help page where you can download it if needed.\n\n\n\n\n\nflowchart TD\n  A[Trusted Research Tool] --&gt; H[Check flags]\n  H --&gt; I[Upload TRT document to Worktribe]\n  I --&gt; B[Worktribe] \n  A --&gt; C[Ethical Funder]\n  C --&gt; G[Upload approval to Worktribe]\n  G --&gt; B\n  D[CRU Costing Spreadsheet] --&gt; B\n  B --&gt; E[Submit for Approval]\n  E --&gt; F[RBD Quotation Letter]\n\n  click A \"https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/\" \"Go to TRT\"\n  click B \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click C \"https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/\" \"Go to UTREC\"\n  click D \"costingtime.html\" \"Costing Information\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent\n  class B warning\n  class C accent\n  class D accent\n  class E success"
   },
   {
     "objectID": "flowchart.html#project-application-successful",
@@ -49,17 +49,80 @@
     "text": "Project Application Successful\n\n\n\n\n\nflowchart TD\n  A[Notify success via Worktribe] --&gt; B[Request Toggl Project]\n  B --&gt; C[Ensure contracting underway]\n  C --&gt; D[Apply for ethical approval if necessary]\n\n  click A \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click B \"https://forms.office.com/e/xG2hvKXGSC\" \"Go to Project Request Form\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A success\n  class B accent"
   },
   {
+    "objectID": "CREEMInfo.html",
+    "href": "CREEMInfo.html",
+    "title": "CREEM Information",
+    "section": "",
+    "text": "This goes to the CREEM policies page\n\n \n\nThis goes to the boiler plate page\n\n \n\nCREEM Website\n\n\n\nsome more text and a different box style\n\nThis goes to the CREEM policies page\nThis goes to the boiler plate page\nCREEM Website"
+  },
+  {
+    "objectID": "boilerplate.html",
+    "href": "boilerplate.html",
+    "title": "Stock Information",
+    "section": "",
+    "text": "Stock CREEM information here"
+  },
+  {
     "objectID": "costingtime.html",
     "href": "costingtime.html",
     "title": "Costing Your Time",
     "section": "",
-    "text": "This page explains the costing spreadsheet and how to use it.\n 📥 Download Costing Spreadsheet"
+    "text": "This page explains the costing spreadsheet and how to use it.\n📥 Download Costing Spreadsheet\nThe spreadsheet will help you convert Worktribe information into project days and hours, and to swap between salary days, project days and project hours."
+  },
+  {
+    "objectID": "costingtime.html#examples",
+    "href": "costingtime.html#examples",
+    "title": "Costing Your Time",
+    "section": "Examples:",
+    "text": "Examples:\n\nExtracting information from Worktribe. Below is a screenshot from Worktribe showing the time allocation of one individual for a project.\n\nHow much time to I have on a project with the following work tribe entry?\n\n\n\n\n\nInserting the above information in the three green boxes gives the following:\n\n\n\n\n\nSo, for this project I have 10.7 project days which equates to 77.6 project hours. Note that Toggl will work in hours and not days. This calculation uses the CRU multiplier of 1.22 to convert from salary days to project days and the St. Andrews daily hours of 7.25 (7hrs 15 mins).\nNote: you can only edit the green boxes on the spreadsheet.\n\nFor FAS to charge your account the right amount (or to invoice) they will need to know salary days used. So, let’s say I have worked for 32 project hours (as taken from Toggl). You can use the bottom table to convert this back to salary days.\n\n\nI should tell FAS that I have worked 5.38 salary days.\n\nThe middle table offers a breakdown of days per project. So, in the first example I have 13 salary days (or I could insert project days) and this breaks down into project days, non-billable days, holidays. The last column shows what the total days (project + non-billable + holidays) of the available 260 weekdays in a year this is.\n\n\nSo, for 13 salary days, I have 2.3 non billable and 10.7 project days and on top of this 2.3 holidays. This totals approximately 15 days of the annual 260 available weekdays. If you are setting up a project and think it will take you 5 days to complete, then fill in 5 in the top line of this table and it will calculate how many salary days to put in as a costing to Worktribe. In this case it would be 6 days.\n\n\n\n\n\n\nIf you are not contracted to the university to work at 100% FTE, changing the box on the left of the spreadsheet will re-calculate how many days you have annually. The images below show the allocation for 100% FTE (top) and 80% FTE (bottom). (Note, the number of weekdays in the year does not change). Also, this does not change anything in the tables on the right-hand side but gives you an indication of the time you have available to work on projects each year."
+  },
+  {
+    "objectID": "creempolicies.html",
+    "href": "creempolicies.html",
+    "title": "CREEM Policies",
+    "section": "",
+    "text": "You can find the CREEM policy on consultancy here\nRemember to:\n\nnotify CREEM Directory/Deputy for approval\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
+  },
+  {
+    "objectID": "creempolicies.html#consultancy",
+    "href": "creempolicies.html#consultancy",
+    "title": "CREEM Policies",
+    "section": "",
+    "text": "You can find the CREEM policy on consultancy here\nRemember to:\n\nnotify CREEM Directory/Deputy for approval\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
+  },
+  {
+    "objectID": "creempolicies.html#creem-travel-fund",
+    "href": "creempolicies.html#creem-travel-fund",
+    "title": "CREEM Policies",
+    "section": "CREEM travel fund",
+    "text": "CREEM travel fund\nCREEM travel fund policy"
+  },
+  {
+    "objectID": "creempolicies.html#fec",
+    "href": "creempolicies.html#fec",
+    "title": "CREEM Policies",
+    "section": "FEC+",
+    "text": "FEC+\nProcesses for FEC+ and SALUND"
+  },
+  {
+    "objectID": "creempolicies.html#creem-phd-scholarships",
+    "href": "creempolicies.html#creem-phd-scholarships",
+    "title": "CREEM Policies",
+    "section": "CREEM PhD Scholarships",
+    "text": "CREEM PhD Scholarships\nThe selection comittee are:\n\nGiorgos Minas\n…\n\nSelection Criteria"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Welcome to the CREEM-CRU Site",
     "section": "",
-    "text": "This is an internal website with useful information for CREEM-CRU staff.\nDate of next staff meeting: 1st October 2025 1200- 1330\n\nUseful Links - including setting up new projects, travel and toggl related links.\nProject flow charts - step through flow charts for costing/preparing projects and what to do once awarded.\nCosting your time - how to use the costing spreadsheet."
+    "text": "This is an internal website with useful information for CREEM-CRU staff.\nDate of next staff meeting: 1st October 2025 1200-1330\nDate of next Research Staff Forum: 17th November 1100-1230"
+  },
+  {
+    "objectID": "index.html#site-navigation",
+    "href": "index.html#site-navigation",
+    "title": "Welcome to the CREEM-CRU Site",
+    "section": "Site Navigation:",
+    "text": "Site Navigation:\n\nUseful Links - including setting up new projects, travel and Toggl related links.\nProject flow charts - step through flow charts for costing/preparing projects and what to do once awarded.\nCosting your time - how to use the costing spreadsheet.\nCREEM Information - stock information and policies on consultancy, travel, FEC+ and PhD Scholarships."
   }
 ]

@@ -14,14 +14,14 @@ flowchart TD
   A --> C[Ethical Funder]
   C --> G[Upload approval to Worktribe]
   G --> B
-  D[Costing Spreadsheet] --> B
+  D[CRU Costing Spreadsheet] --> B
   B --> E[Submit for Approval]
   E --> F[RBD Quotation Letter]
 
   click A "https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/" "Go to TRT"
   click B "https://st-andrews.worktribe.com/index.jx" "Go to Worktribe"
   click C "https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/" "Go to UTREC"
-  click D "files/Costing_Spreadsheet_21Nov24.xlsm" "Download spreadsheet"
+  click D "costingtime.html" "Costing Information"
   
     %% 🎨 Define reusable styles (blue palette)
   classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff

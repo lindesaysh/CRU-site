@@ -14,24 +14,10 @@ title: "Useful Links"
 
 ## Travel
 - [Travel Registration and Risk Assessment](https://www.st-andrews.ac.uk/study-abroad/travel/travelra/home)
-- [Oracle](https://fa-evkh-saasfaprod1.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome?_adf.ctrl-state=17dbf0657y_1&_adf.no-new-window-redirect=true&_afrLoop=39287145532206288&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=665&_afrMFDW=1280&_afrMFDH=800&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=144&_afrMFG=0&_afrMFS=0&_afrMFO=0) — Expenses 
+- [Oracle](https://fa-evkh-saasfaprod1.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome?_adf.ctrl-state=17dbf0657y_1&_adf.no-new-window-redirect=true&_afrLoop=39287145532206288&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=665&_afrMFDW=1280&_afrMFDH=800&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=144&_afrMFG=0&_afrMFS=0&_afrMFO=0) — Expenses
+- [CREEM travel fund policy](https://universityofstandrews907.sharepoint.com/:w:/r/sites/creem/Shared%20Documents/Policies%20and%20processes/Travel%20guidance%20and%20template%20for%20requests.docx?d=wd4923634b36c41bb97140c76037ce298&csf=1&web=1&e=edtBrC)
 
 ## Toggl
 
 - [Toggl](https://track.toggl.com/projects/8673902/list)
 - [Project Form](https://forms.office.com/e/xG2hvKXGSC) - Toggl project setup form
-
-
-<!-- <div class="link-grid"> -->
-
-<!-- <a class="link-card" href="https://track.toggl.com/projects/8673902/list" target="_blank"> -->
-<!--   <h3>My Blog</h3> -->
-<!--   <p>Articles and tutorials</p> -->
-<!-- </a> -->
-
-<!-- <a class="link-card" href="https://forms.office.com/e/xG2hvKXGSC" target="_blank"> -->
-<!--   <h3>GitHub</h3> -->
-<!--   <p>My projects and code</p> -->
-<!-- </a> -->
-
-<!-- </div> -->

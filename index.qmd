@@ -4,10 +4,20 @@
 
 This is an internal website with useful information for CREEM-CRU staff.
 
-**Date of next staff meeting**: 1st October 2025 1200- 1330
+**Date of next staff meeting:** 1st October 2025 1200-1330
 
-1.  [Useful Links](links.html) - including setting up new projects, travel and toggl related links.
+-   [Meeting Agenda](https://universityofstandrews907.sharepoint.com/:w:/r/sites/ruwpa/Shared Documents/Admin meeting agenda/Administration meeting Oct_2025.docx)
+
+**Date of next Research Staff Forum:** 17th November 1100-1230
+
+-   sign up [here](https://www.st-andrews.ac.uk/pdms/index.php?mode=single&query=15361).  Note: there will be an online link for remote staff. 
+
+## Site Navigation:
+
+1.  [Useful Links](links.html) - including setting up new projects, travel and Toggl related links.
 
 2.  [Project flow charts](flowchart.html) - step through flow charts for costing/preparing projects and what to do once awarded.
 
 3.  [Costing your time](costingtime.qmd) - how to use the costing spreadsheet.
+
+4.  [CREEM Information](CREEMInfo.qmd) - stock information and policies on consultancy, travel, FEC+ and PhD Scholarships.

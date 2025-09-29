@@ -10,12 +10,14 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: flowchart.qmd
-        text: Flow Chart
       - href: links.qmd
         text: Links
+      - href: flowchart.qmd
+        text: Flow Chart
       - href: costingtime.qmd
         text: Costing Spreadsheet
+      - href: CREEMInfo.qmd
+        text: CREEM Information
     right:
       - icon: github
         href: https://github.com/lindesaysh/CRU-site

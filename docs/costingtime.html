@@ -96,16 +96,20 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./flowchart.html"> 
-<span class="menu-text">Flow Chart</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./links.html"> 
 <span class="menu-text">Links</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./flowchart.html"> 
+<span class="menu-text">Flow Chart</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link active" href="./costingtime.html" aria-current="page"> 
 <span class="menu-text">Costing Spreadsheet</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./CREEMInfo.html"> 
+<span class="menu-text">CREEM Information</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -150,8 +154,57 @@ ul.task-list li input[type="checkbox"] {
 
 <p>This page explains the costing spreadsheet and how to use it.</p>
 <p><a class="btn btn-primary" href="files/Costing_Spreadsheet_21Nov24.xlsm" download=""> 📥 Download Costing Spreadsheet </a></p>
+<p>The spreadsheet will help you convert Worktribe information into project days and hours, and to swap between salary days, project days and project hours.</p>
+<section id="examples" class="level2">
+<h2 class="anchored" data-anchor-id="examples">Examples:</h2>
+<ol type="1">
+<li>Extracting information from Worktribe. Below is a screenshot from Worktribe showing the time allocation of one individual for a project.</li>
+</ol>
+<p>How much time to I have on a project with the following work tribe entry?</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/costing1.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<p>Inserting the above information in the three green boxes gives the following:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/costing2.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<p>So, for this project I have 10.7 project days which equates to 77.6 project hours. Note that Toggl will work in hours and not days. This calculation uses the CRU multiplier of 1.22 to convert from salary days to project days and the St.&nbsp;Andrews daily hours of 7.25 (7hrs 15 mins).</p>
+<p><strong>Note: you can only edit the green boxes on the spreadsheet.</strong></p>
+<ol start="2" type="1">
+<li>For FAS to charge your account the right amount (or to invoice) they will need to know salary days used. So, let’s say I have worked for 32 project hours (as taken from Toggl). You can use the bottom table to convert this back to salary days.</li>
+</ol>
+<p><img src="images/costing3.png" class="img-fluid"></p>
+<p>I should tell FAS that I have worked 5.38 salary days.</p>
+<ol start="3" type="1">
+<li>The middle table offers a breakdown of days per project. So, in the first example I have 13 salary days (or I could insert project days) and this breaks down into project days, non-billable days, holidays. The last column shows what the total days (project + non-billable + holidays) of the available 260 weekdays in a year this is.</li>
+</ol>
+<p><img src="images/costing4.png" class="img-fluid"></p>
+<p>So, for 13 salary days, I have 2.3 non billable and 10.7 project days and on top of this 2.3 holidays. This totals approximately 15 days of the annual 260 available weekdays. If you are setting up a project and think it will take you 5 days to complete, then fill in 5 in the top line of this table and it will calculate how many salary days to put in as a costing to Worktribe. In this case it would be 6 days.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/costing5.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<ol start="4" type="1">
+<li>If you are not contracted to the university to work at 100% FTE, changing the box on the left of the spreadsheet will re-calculate how many days you have annually. The images below show the allocation for 100% FTE (top) and 80% FTE (bottom). (Note, the number of weekdays in the year does not change). Also, this does not change anything in the tables on the right-hand side but gives you an indication of the time you have available to work on projects each year.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/costing6.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/costing7.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
+</figure>
+</div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

@@ -1,0 +1,15 @@
+---
+title: "CREEM Information"
+css: stylebox.css
+---
+
+
+<div class="box-grid">
+
+[CREEM policies page](creempolicies.qmd){.box}
+
+[Stock CREEM information](boilerplate.qmd){.box}
+
+[CREEM Website](https://www.creem.st-andrews.ac.uk){.box}
+
+</div>
