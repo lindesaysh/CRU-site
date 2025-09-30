@@ -24,10 +24,11 @@ Remember to:
 
 ## CREEM PhD Scholarships
 
-The selection comittee are:
+The selection committee are:
 
--   Giorgos Minas
-
--   ...
+-   Len Thomas,
+-   David Borchers,
+-   Tiago Marques,
+-   Erica Ye
 
 [Selection Criteria](https://universityofstandrews907.sharepoint.com/:w:/r/sites/creem/Shared%20Documents/Policies%20and%20processes/CREEM%20PhD%20Scholarship%20Selection%20Criteria.docx?d=w0f0e60e8262948619cbe4d83130eb4ad&csf=1&web=1&e=VXG6HH)
