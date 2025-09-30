@@ -14,6 +14,13 @@
     "text": "Worktribe — Budgets\nTrusted Research Tool — Research ethics form\nUTREC - Ethical funders application form\n\n 📥 Download Costing Spreadsheet"
   },
   {
+    "objectID": "links.html#finance-management",
+    "href": "links.html#finance-management",
+    "title": "Useful Links",
+    "section": "Finance Management",
+    "text": "Finance Management\n\nWorktribe — Budgets\nQlikview — Finance dashboards"
+  },
+  {
     "objectID": "links.html#travel",
     "href": "links.html#travel",
     "title": "Useful Links",
@@ -60,7 +67,28 @@
     "href": "boilerplate.html",
     "title": "Stock Information",
     "section": "",
-    "text": "Stock CREEM information will be here"
+    "text": "Stock CREEM information will appear here"
+  },
+  {
+    "objectID": "boilerplate.html#what-is-creem",
+    "href": "boilerplate.html#what-is-creem",
+    "title": "Stock Information",
+    "section": "What is CREEM?",
+    "text": "What is CREEM?\nThe Centre for Research into Ecological and Environmental Modelling (CREEM) is a leading research centre specialising in the development of statistical methods for ecological and environmental data. The centre focuses on spatial modelling, wildlife population assessments, and environmental impact assessments, with a strong emphasis on advancing survey design and data analysis techniques. CREEM is a vibrant and dynamic group of interdisciplinary researchers at the University of St Andrews bridging the schools of Mathematics and Statistics, Biology, Computer Science and Geography & Sustainable Development (https://www.creem.st-andrews.ac.uk/about/).\nSupporting its research activities, CREEM has a dedicated team specialising in contract research and consultancy through the Contract Research Unit (CREEM-CRU), formerly known as the Research Unit for Wildlife Population Assessment (RUWPA). With over 25 years of experience, CREEM-CRU has successfully delivered a wide range of projects, focusing on survey design using visual, digital, and acoustic techniques, as well as animal abundance estimation and environmental impact assessment and risk mitigation. The unit also provides tailored software solutions, technical reviews, and both group and one-to-one training to meet client needs.\nVision: A sustainable and biodiverse world underpinned by ecological understanding and evidence.\nMission: We develop, apply, and promote world-leading, interdisciplinary research and innovation through statistical and quantitative methodological developments, provision of training, and collaboration to support effective conservation and management of the natural world."
+  },
+  {
+    "objectID": "boilerplate.html#windfarm-related-example",
+    "href": "boilerplate.html#windfarm-related-example",
+    "title": "Stock Information",
+    "section": "Windfarm related example:",
+    "text": "Windfarm related example:\nCentre for Research into Ecological and Environmental Modelling (CREEM) is an interdisciplinary research centre across the schools of Mathematics and Statistics, Biology, Computer Science and Geography at the University of St Andrews. CREEM comprises of approximately 14 academic staff, 17 research staff and 10 PhD students across these schools who specialise in developing and applying innovative mathematical and statistical methods to solve problems in biology, ecology and geography. One of the larger research areas is the Impact assessment and risk mitigation group which has worked on renewables projects across the world (e.g. UK, USA, Denmark and Australia) working with industry, government and a range of scientists and scientific bodies. CREEM has undertaken large scale research projects, shorter term research and review and advisory work for the marine renewables sector with funders including the Department for Energy (USA), Danish Energy Agency, Scottish Government, NatureScot, JNCC, HiDef and RPS. CREEM has extensive experience in collaborating with multiple project partners and is currently involved in three consortium projects on sensitivity/risk mapping for UK waters, Danish waters and the East coast of the USA. It also has long term experience in tool development and support, knowledge exchange, and quantification of impacts on seabirds and marine mammals including post construction monitoring and analysis."
+  },
+  {
+    "objectID": "boilerplate.html#project-summaries",
+    "href": "boilerplate.html#project-summaries",
+    "title": "Stock Information",
+    "section": "Project Summaries:",
+    "text": "Project Summaries:\nLong-Term Impacts on Long-Tailed Duck Distributions Resulting from the Construction of The Rødsand II and Nysted Offshore Wind Farms, Denmark (2018). Client details: E.ON Climate and Renewables, Sweden. Description of project: Analysis of pre-construction data (2000-2002), post construction of Nysted (2003-2007), post construction of Nysted and Rødsand II (2011) and 7 years post construction of both (2018) to assess changes in distribution of long-tailed ducks. The report documented that the 2018 density of Long-tailed Duck within the wind farms remains significantly lower than it was prior to the construction of the wind farms. Comparing bird densities between the two latest phases (2011 and 2018) showed modest increase in Long-tailed Duck densities in and around the wind farm areas. Roles and responsibilities: Aarhus University- project management, data provision and reporting, St Andrews – Analysis and reporting.\nSensitivity Mapping for Danish Waters, Seabird Group (2023-2024). Client details: Danish Energy Agency. Description of project: Development of a risk screening/sensitivity mapping tool for all Danish waters in relation to offshore windfarms. Analysis of both wide-scale and developer aerial survey data to form the foundation of a sensitivity framework. Further work packages include assessment of cumulative effects and ensuring long-term usability of outputs. Roles and responsibilities: NIRAS – overall project management, Aarhus University- seabird group project management, data provision, risk components and reporting, St Andrews (CREEM) – development of sensitivity framework, spatial analysis, implementation of framework and reporting.\nWildlife and Offshore Wind (WOW): A Systems Approach to Research and Risk Assessment for Offshore Wind Development from Maine to North Carolina (2022-2026). Client details: Department of Energy. Description of project: This project involves a consortium of over 15 groups. It will provide frameworks for efficient and effective assessment of the potential effects of offshore wind development on wildlife. Objectives are a gap analysis and framework development and to address any gaps with targeted data collection and validation of emerging technology. The work is undertaken across a variety of taxa and habitats at a range of spatial and temporal scales. Outputs include an open-source system with the Department of Energy, wind energy developers, and the stakeholder community to facilitate responsible development of offshore wind energy. Roles and responsibilities: Duke University – overall project management, St Andrews (CREEM) – Project lead for Frameworks and team involvement for Birds and Bats, Data Synthesis and Habitats components."
   },
   {
     "objectID": "costingtime.html",
@@ -81,14 +109,14 @@
     "href": "creempolicies.html",
     "title": "CREEM Policies",
     "section": "",
-    "text": "You can find the CREEM policy on consultancy here\nRemember to:\n\nnotify CREEM Directory/Deputy for approval\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
+    "text": "You can find the CREEM policy on consultancy here\nRemember to:\n\nnotify CREEM Director/Deputy for approval\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
   },
   {
     "objectID": "creempolicies.html#consultancy",
     "href": "creempolicies.html#consultancy",
     "title": "CREEM Policies",
     "section": "",
-    "text": "You can find the CREEM policy on consultancy here\nRemember to:\n\nnotify CREEM Directory/Deputy for approval\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
+    "text": "You can find the CREEM policy on consultancy here\nRemember to:\n\nnotify CREEM Director/Deputy for approval\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
   },
   {
     "objectID": "creempolicies.html#creem-travel-fund",
@@ -109,7 +137,7 @@
     "href": "creempolicies.html#creem-phd-scholarships",
     "title": "CREEM Policies",
     "section": "CREEM PhD Scholarships",
-    "text": "CREEM PhD Scholarships\nThe selection comittee are:\n\nLen Thomas,\nDavid Borchers,\nTiago Marques,\nErica Ye\n\nSelection Criteria"
+    "text": "CREEM PhD Scholarships\nThe selection committee are:\n\nLen Thomas,\nDavid Borchers,\nTiago Marques,\nErica Ye\n\nSelection Criteria"
   },
   {
     "objectID": "index.html",

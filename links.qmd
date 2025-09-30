@@ -4,6 +4,7 @@ title: "Useful Links"
 
 
 ## Setting up a new project:
+
 - [Worktribe](https://st-andrews.worktribe.com/index.jx) — Budgets 
 - [Trusted Research Tool](https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/) — Research ethics form
 - [UTREC](https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/) - Ethical funders application form
@@ -11,6 +12,12 @@ title: "Useful Links"
 <a class="btn btn-primary" href="files/Costing_Spreadsheet_21Nov24.xlsm" download>
   📥 Download Costing Spreadsheet
 </a>
+
+
+## Finance Management
+
+- [Worktribe](https://st-andrews.worktribe.com/index.jx) — Budgets
+- [Qlikview](https://www.st-andrews.ac.uk/business-intelligence/) — Finance dashboards
 
 ## Travel
 - [Travel Registration and Risk Assessment](https://www.st-andrews.ac.uk/study-abroad/travel/travelra/home)
