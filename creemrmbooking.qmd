@@ -1,0 +1,11 @@
+---
+title: "Room Booking"
+---
+
+-   [Seminar Room]{.underline} - Booking is on timetabling, please email Danielle/Stuart at maths-research-admin\@st-andrews.ac.uk
+
+-   [Rm 111]{.underline} (Regina/Carls old office) - sign up sheet on door for now, will be added to booking system. Useful for taking Teams calls or meetings of 2 people.
+
+-   [CREEM Hot Desk](https://resourcebooker.st-andrews.ac.uk)
+
+-   [Boardroom](CREEM room booking calendar 2025.xlsx)

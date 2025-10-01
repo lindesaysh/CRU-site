@@ -20,4 +20,4 @@ This is an internal website with useful information for CREEM-CRU staff.
 
 3.  [Costing your time](costingtime.qmd) - how to use the costing spreadsheet.
 
-4.  [CREEM Information](CREEMInfo.qmd) - stock information and policies on consultancy, travel, FEC+ and PhD Scholarships.
+4.  [CREEM Information](CREEMInfo.qmd) - room bookings, stock information, CREEM policies on consultancy, travel, FEC+ and PhD Scholarships and university policies. 

@@ -2,7 +2,7 @@
 title: "University Policies"
 ---
 
-[Main policy page](https://www.st-andrews.ac.uk/policy/index.php_)
+[Main policy page](https://www.st-andrews.ac.uk/policy/index.php)
 
 [Consultancy](https://www.st-andrews.ac.uk/policy/research-external-work/internal/consultancy-policy---20-02-25.pdf)
 

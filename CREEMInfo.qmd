@@ -6,6 +6,8 @@ css: stylebox.css
 
 <div class="box-grid">
 
+[CREEM Room Bookings](creemrmbooking.qmd){.box}
+
 [CREEM policies page](creempolicies.qmd){.box}
 
 [Stock CREEM information](boilerplate.qmd){.box}
