@@ -2,10 +2,10 @@
 title: "Room Booking"
 ---
 
--   [Seminar Room]{.underline} - Booking is on timetabling, please email Danielle/Stuart at maths-research-admin\@st-andrews.ac.uk
+-   [Seminar Room (OBV:125)]{.underline} - Booking is on timetabling, please email Danielle/Stuart at maths-research-admin\@st-andrews.ac.uk
 
 -   [Rm 111]{.underline} (Regina/Carls old office) - sign up sheet on door for now, will be added to booking system. Useful for taking Teams calls or meetings of 2 people.
 
 -   [CREEM Hot Desk](https://resourcebooker.st-andrews.ac.uk)
 
--   [Boardroom](CREEM room booking calendar 2025.xlsx)
+-   [Boardroom](https://universityofstandrews907.sharepoint.com/:x:/r/sites/CREEM723-CREEMRoomBookings/Shared%20Documents/CREEM%20Room%20Bookings/CREEM%20room%20booking%20calendar%202025.xlsx?d=wba1197d0efc94a9c8e18c9191eac6c54&csf=1&web=1&e=4zlzFx)
