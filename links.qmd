@@ -36,3 +36,8 @@ title: "Useful Links"
 - [HR Self Service](https://www.st-andrews.ac.uk/staff/self-service/)
 - [University Policy Page](https://www.st-andrews.ac.uk/policy/index.php_)
 - [Microsoft 365](https://login.microsoftonline.com/?whr=st-andrews.ac.uk)
+
+## OneDrives
+
+- [CREEM-CRU drive](https://universityofstandrews907-my.sharepoint.com/shared?id=%2Fsites%2Fruwpa%2FShared%20Documents&listurl=https%3A%2F%2Funiversityofstandrews907%2Esharepoint%2Ecom%2Fsites%2Fruwpa%2FShared%20Documents)
+- [CREEM onedrive](https://universityofstandrews907-my.sharepoint.com/shared?id=%2Fsites%2Fcreem%2FShared%20Documents&listurl=https%3A%2F%2Funiversityofstandrews907%2Esharepoint%2Ecom%2Fsites%2Fcreem%2FShared%20Documents) - CREEM-CRU folder for report archive, work schedule, primary interests etc. 
