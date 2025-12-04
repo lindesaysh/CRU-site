@@ -19,5 +19,14 @@
   },
   "boilerplate.qmd": {
     "boilerplate.html": "5e9465f2"
+  },
+  "unipolicies.qmd": {
+    "unipolicies.html": "8d53d0bb"
+  },
+  "creemrmbooking.qmd": {
+    "creemrmbooking.html": "fd1a8d06"
+  },
+  "Toggl.qmd": {
+    "Toggl.html": "397ea916"
   }
 }

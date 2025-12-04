@@ -16,6 +16,8 @@ website:
         text: Flow Chart
       - href: costingtime.qmd
         text: Costing Spreadsheet
+      - href: Toggl.qmd
+        text: Toggl
       - href: CREEMInfo.qmd
         text: CREEM Information
     right:
