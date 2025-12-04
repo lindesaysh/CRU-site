@@ -1,0 +1,103 @@
+---
+title: "Using Toggl"
+---
+
+This page gives some information about Toggl and how various aspects work.
+
+## Overview
+
+Each staff member is automatically provided with three administrative projects. The remaining ones are for costed time.
+
+#### Administrative Projects:
+
+-   Non-Billable (*NB-yourname*)
+
+    -   These hours are allocated annually from 1st November each year and are based on your %FTE
+
+    -   More details: \[Non-Billable\]
+
+-   Leave (*Leave 25-26 (1 day = 7hr 15mins*))
+
+    -   From 1st August each year there is a new project allocated on the basis of your %FTE
+
+    -   Each person has a task (your name) within the leave folder
+
+-   Sick and Special Leave
+
+    -   These are unallocated hours and each person has a task (your name) within this folder
+
+    -   If you are adding hours here, please remember to notify your Line Manager as per university policy (for more \[see here\](<https://lindesaysh.github.io/CRU-site/unipolicies.html>))
+
+#### Costed Projects:
+
+-   these projects are allocated from a worktribe projects/budget, consultancy or internal funding. To get one added to your Toggl, the PI (or designated other) should fill in the \[Microsoft Project Form\](<https://forms.office.com/e/xG2hvKXGSC)>.
+
+-   Each person on the project has a task (your name) in the project with project hours allocated. **Note:** Salary hours are those costed for on Worktribe/Consultancy agreement. Project hours are the hours you have available to work on the project. These are less than salary hours as a portion of costed time is allocated to non-billable. For translation between the two, see the \[Costing Spreadsheet\](<https://lindesaysh.github.io/CRU-site/costingtime.html>)
+
+-   Please allow approx a week for the new project to appear. If not, please email maths-research-admin\@st-andrews.ac.uk.
+
+#### Other Projects:
+
+Some staff who work a % FTE elsewhere have an additional folder to allow them to track time for projects/admin external to St Andrews that is not part of their % FTE for St Andrews.
+
+#### General Notes
+
+-   Please remember to ensure that you add time to a task with your name on it (not just a project). This is important as time allocations to each person are made at a task level.
+
+![](images/Toggl_addprojecttask.png)
+
+-   Checking time entries that are missing a task:
+
+    -   Navigate to the "Reports" tab in the Navigation bar on the left hand side and go to "My Reports" (1 and 2 in the figure below)
+
+    ![](images/Toggl_emptytaskreport.png)
+
+    -   Click on the report "Entries without Tasks". This is a report i have set up and shared with everyone. It checks what time entries do not have tasks and sorts by team member and project. **Note:** I have filtered out Non-Billable projects (as the task set up is up to you), and any external/non-standard projects (those under "Other" above).
+
+    -   Once in the report, scroll down below the bar chart to get the member and project breakdown. Here you will find if you have any time entries without tasks.
+
+-   For information on how to do edit any time entries that are missing a task, see this [video](https://st-andrews.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3d630c24-d98f-473b-8625-b25f00ed6503). \[**LSH to update video for newer Toggl interface\]**
+
+## Non-Billable Folder Details
+
+You may add as many taks as you like to your NB project folder. Some examples might include Admin, Seminars/Research Meetings, Proposals, Workshops/Conferences, Personal Development, REF Impact, Paper X, Committe X etc.
+
+#### How to add tasks:
+
+-   Navigate to your Non-Billable folder
+
+-   Click on the "Add Task" button (circled in green)
+
+    ![](images/Toggl_NB_newtask.png)
+
+Your hours allocated for NB are calculated on an annual basis according to your FTE. The hours will refresh yearly on the 1st November. **Note:** If your FTE changes, please let Danielle/Lindesay know your new %FTE and the date of the change.
+
+#### How to check current and previous NB usage:
+
+-   Navigate to your Non-Billable folder
+
+-   In the top right (circled in green below) is a box denoting "Current Period". This tells you that you are looking at your hours allocated to tasks in the current 1st November to 31st October period. **Note:** The date to the left that is shown as *1 Nov 2024* is a little misleading as it represents the original start date of the folder and not the current period.
+
+-   To look at previous periods (e.g. the first period from 1st Nov 2024 to 31st October 2025) click on the small arrow to the left of the calendar icon in the green circled box shown below.
+
+![](images/Toggl_NB_currentperiod.png)
+
+## Adding Time Entries
+
+There are four ways to add time entries
+
+-   **Live tracking.** Use the play button to live track time. Remember to add your project (and task) using the folder icon.
+
+![](images/Toggl_livetime.png)
+
+-   **Calendar view.** Drag the hours you want and add. Remember to add your project (and task) using the folder icon. You can also duplicate entries (by right clicking) and move the duplicated entry to a new location on the calendar.
+
+    ![](images/Toggl_calendar.png)
+
+-   **List view**. A little less intuitive to add time but allows you to see your live tracked entries. You will have to duplicate an entry and change the hours or use a dummy live tracked entry and manually change the times.
+
+    ![](images/Toggl_list.png)
+
+-   **Timesheet view**. Useful if you like to tot up your hours at the end of the day or week (please ensure you keep up to date at least weekly). Easy to add rows for new projects/tasks and copy across last weeks entries if you have a regular schedule.
+
+    ![](images/Toggl_timesheet.png)

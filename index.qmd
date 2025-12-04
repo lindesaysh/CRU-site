@@ -8,9 +8,9 @@ This is an internal website with useful information for CREEM-CRU staff.
 
 -   [October 2025 Meeting Minutes](https://universityofstandrews907.sharepoint.com/:w:/r/sites/ruwpa/Shared%20Documents/Admin%20meeting%20agenda/Administration%20meeting%20Oct_2025_minutes.docx?d=wcca20a65afb641bc8061794653dcc6aa&csf=1&web=1&e=4FLmhn)
 
-**Date of next Research Staff Forum:** 17th November 1100-1230
+**Date of next Research Staff Forum:** Thursday 14th May 1100-1230, Conference room (WBH) - hybrid
 
--   sign up [here](https://www.st-andrews.ac.uk/pdms/index.php?mode=single&query=15361).  Note: there will be an online link for remote staff. 
+-   sign up [here](https://www.st-andrews.ac.uk/pdms/index.php?mode=single&query=15369).  Note: there will be an online link for remote staff. 
 
 ## Site Navigation:
 
@@ -20,4 +20,6 @@ This is an internal website with useful information for CREEM-CRU staff.
 
 3.  [Costing your time](costingtime.qmd) - how to use the costing spreadsheet.
 
-4.  [CREEM Information](CREEMInfo.qmd) - room bookings, stock information, CREEM policies on consultancy, travel, FEC+ and PhD Scholarships and university policies. 
+4.  [Toggl](Toggl.html) - Information on using Toggl
+
+5.  [CREEM Information](CREEMInfo.qmd) - room bookings, stock information, CREEM policies on consultancy, travel, FEC+ and PhD Scholarships and university policies. 
