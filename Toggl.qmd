@@ -56,7 +56,7 @@ Some staff who work a % FTE elsewhere have an additional folder to allow them to
 
     -   Once in the report, scroll down below the bar chart to get the member and project breakdown. Here you will find if you have any time entries without tasks.
 
--   For information on how to do edit any time entries that are missing a task, see this [video](https://st-andrews.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3d630c24-d98f-473b-8625-b25f00ed6503). \[\*\*LSH to update video for newer Toggl interface\]\*\*
+-   For information on how to do edit any time entries that are missing a task, see this [video](https://st-andrews.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=61b02f08-1fe2-4b66-8e6a-b3af0152a7d7&start=0.846979).
 
 ## Non-Billable Folder Details
 
