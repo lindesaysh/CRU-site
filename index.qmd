@@ -4,7 +4,10 @@
 
 This is an internal website with useful information for CREEM-CRU staff.
 
-*Last Update:* `r timestamp()`
+*Last Update:* 
+```{r, echo=FALSE}
+timestamp()
+```
 
 **Date of next staff meeting:** 19th January 930am
 
