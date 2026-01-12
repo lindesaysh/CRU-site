@@ -25,14 +25,14 @@
     "href": "links.html#finance-management",
     "title": "Useful Links",
     "section": "Finance Management",
-    "text": "Finance Management\n\nWorktribe — Budgets\nQlikview — Finance dashboards"
+    "text": "Finance Management\n\nWorktribe — Budgets\nQlikview — Finance dashboards\nImpact Funding"
   },
   {
     "objectID": "links.html#travel",
     "href": "links.html#travel",
     "title": "Useful Links",
     "section": "Travel",
-    "text": "Travel\n\nTravel Registration and Risk Assessment\nOracle — Expenses\nCREEM travel fund policy"
+    "text": "Travel\n\nTravel Registration and Risk Assessment\nTravel Insurance\nOracle — Expenses\nCREEM travel fund policy"
   },
   {
     "objectID": "links.html#toggl",
@@ -46,7 +46,7 @@
     "href": "links.html#general",
     "title": "Useful Links",
     "section": "General",
-    "text": "General\n\nSt Andrews Staff Page\nHR Self Service\nUniversity Policy Page\nMicrosoft 365"
+    "text": "General\n\nHR Self Service\nPure Login\nSt Andrews Staff Page\nUniversity Policy Page\nMicrosoft 365"
   },
   {
     "objectID": "links.html#onedrives",
@@ -156,9 +156,23 @@
   {
     "objectID": "CREEMInfo.html",
     "href": "CREEMInfo.html",
-    "title": "CREEM Information",
+    "title": "CREEM/University Information",
     "section": "",
-    "text": "CREEM Room Bookings\nCREEM policies page\nStock CREEM information\nCREEM Website\nUniversity Policies"
+    "text": "CREEM Room Bookings\nCREEM policies page\nStock CREEM information\nCREEM Website"
+  },
+  {
+    "objectID": "CREEMInfo.html#creem-information",
+    "href": "CREEMInfo.html#creem-information",
+    "title": "CREEM/University Information",
+    "section": "",
+    "text": "CREEM Room Bookings\nCREEM policies page\nStock CREEM information\nCREEM Website"
+  },
+  {
+    "objectID": "CREEMInfo.html#university-information",
+    "href": "CREEMInfo.html#university-information",
+    "title": "CREEM/University Information",
+    "section": "University Information",
+    "text": "University Information\n\nUniversity Policies\nHR Self Service\nMicrosoft 365"
   },
   {
     "objectID": "creemrmbooking.html",
@@ -172,7 +186,7 @@
     "href": "index.html",
     "title": "Welcome to the CREEM-CRU Site",
     "section": "",
-    "text": "This is an internal website with useful information for CREEM-CRU staff.\nDate of next staff meeting: TBD\nDate of next Research Staff Forum: Thursday 14th May 1100-1230, Conference room (WBH) - hybrid"
+    "text": "This is an internal website with useful information for CREEM-CRU staff.\nLast Update: r timestamp()\nDate of next staff meeting: 19th January 930am\nDate of next Research Staff Forum: Thursday 14th May 1100-1230, Conference room (WBH) - hybrid"
   },
   {
     "objectID": "index.html#site-navigation",

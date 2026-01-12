@@ -1,8 +1,9 @@
 ---
-title: "CREEM Information"
+title: "CREEM/University Information"
 css: stylebox.css
 ---
 
+## CREEM Information
 
 <div class="box-grid">
 
@@ -14,6 +15,17 @@ css: stylebox.css
 
 [CREEM Website](https://www.creem.st-andrews.ac.uk){.box}
 
+</div>
+
+
+## University Information
+
+<div class="box-grid">
+
 [University Policies](unipolicies.qmd){.box}
+
+[HR Self Service](https://www.st-andrews.ac.uk/staff/self-service/){.box}
+
+[Microsoft 365](https://m365.cloud.microsoft/apps/){.box}
 
 </div>
