@@ -9,9 +9,9 @@ This is an internal website with useful information for CREEM-CRU staff.
 timestamp()
 ```
 
-**Date of next staff meeting:** 19th January 930am
+**Date of next staff meeting:** TBD (late April/early May)
 
--   [October 2025 Meeting Minutes](https://universityofstandrews907.sharepoint.com/:w:/r/sites/ruwpa/Shared%20Documents/Admin%20meeting%20agenda/Administration%20meeting%20Oct_2025_minutes.docx?d=wcca20a65afb641bc8061794653dcc6aa&csf=1&web=1&e=4FLmhn)
+-   [January 2026 Meeting Minutes](https://universityofstandrews907.sharepoint.com/:w:/r/sites/ruwpa/Shared%20Documents/Admin%20meeting%20agenda/2026/Administration%20meeting%20Jan_2026_minutes.docx?d=we5797bd555114b1998ec7df3c17b7506&csf=1&web=1&e=fzB5T7)
 
 **Date of next Research Staff Forum:** Thursday 14th May 1100-1230, Conference room (WBH) - hybrid
 
@@ -24,8 +24,12 @@ timestamp()
 
 2.  [Project flow charts](flowchart.html) - step through flow charts for costing/preparing projects and what to do once awarded.
 
-3.  [Costing your time](costingtime.qmd) - how to use the costing spreadsheet.
+3.  [CREEM/Uni Information](CREEMInfo.qmd) - room bookings, stock information, CREEM policies on consultancy, travel, FEC+ and PhD Scholarships and university policies.
 
-4.  [Toggl](Toggl.html) - Information on using Toggl
+4.  [Support](support.qmd) - links to report and support too, mediation services and staff wellbeing page. 
 
-5.  [CREEM Information](CREEMInfo.qmd) - room bookings, stock information, CREEM policies on consultancy, travel, FEC+ and PhD Scholarships and university policies.
+5.  [Costing your time](costingtime.qmd) - how to use the costing spreadsheet.
+
+6.  [Toggl](Toggl.html) - Information on using Toggl
+
+

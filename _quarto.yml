@@ -14,12 +14,15 @@ website:
         text: Links
       - href: flowchart.qmd
         text: Flow Chart
+      - href: CREEMInfo.qmd
+        text: CREEM/Uni Information
+      - href: support.qmd
+        text: Support
       - href: costingtime.qmd
         text: Costing Spreadsheet
       - href: Toggl.qmd
         text: Toggl
-      - href: CREEMInfo.qmd
-        text: CREEM Information
+
     right:
       - icon: github
         href: https://github.com/lindesaysh/CRU-site

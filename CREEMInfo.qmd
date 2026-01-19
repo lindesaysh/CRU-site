@@ -24,6 +24,8 @@ css: stylebox.css
 
 [University Policies](unipolicies.qmd){.box}
 
+[Research Integrity](https://www.st-andrews.ac.uk/research/integrity-ethics/research-integrity/){.box}
+
 [HR Self Service](https://www.st-andrews.ac.uk/staff/self-service/){.box}
 
 [Microsoft 365](https://m365.cloud.microsoft/apps/){.box}
