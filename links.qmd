@@ -27,6 +27,7 @@ title: "Useful Links"
 - [Travel Insurance](https://www.st-andrews.ac.uk/staff/policy/planning-office/insurance/university-travel/)
 - [Oracle](https://fa-evkh-saasfaprod1.fa.ocs.oraclecloud.com/fscmUI/faces/FuseWelcome?_adf.ctrl-state=17dbf0657y_1&_adf.no-new-window-redirect=true&_afrLoop=39287145532206288&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=665&_afrMFDW=1280&_afrMFDH=800&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=144&_afrMFG=0&_afrMFS=0&_afrMFO=0) — Expenses
 - [CREEM travel fund policy](https://universityofstandrews907.sharepoint.com/:w:/r/sites/creem/Shared%20Documents/Policies%20and%20processes/Travel%20guidance%20and%20template%20for%20requests.docx?d=wd4923634b36c41bb97140c76037ce298&csf=1&web=1&e=edtBrC)
+- [CREEM travel budget request form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=yyZW-KgN00mqWGTvZ47wGo6r1_p0xURDogjb5FfuRaxURjMwSTI4S0xVUk4wTEY1S1RMRjAyQlVPVS4u)
 
 ## Toggl
 
@@ -38,8 +39,9 @@ title: "Useful Links"
 - [HR Self Service](https://www.st-andrews.ac.uk/staff/self-service/)
 - [Pure Login](https://www.st-andrews.ac.uk/research/support/pure/)
 - [St Andrews Staff Page](https://www.st-andrews.ac.uk/staff/)
-- [University Policy Page](https://www.st-andrews.ac.uk/policy/index.php_)
+- [University Policy Page](https://www.st-andrews.ac.uk/policy/index.php)
 - [Microsoft 365](https://m365.cloud.microsoft/apps/)
+- [Research Hub](https://universityofstandrews907.sharepoint.com/sites/ResearchatStAndrews)
 
 ## OneDrives
 

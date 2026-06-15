@@ -28,6 +28,6 @@ css: stylebox.css
 
 [HR Self Service](https://www.st-andrews.ac.uk/staff/self-service/){.box}
 
-[Microsoft 365](https://m365.cloud.microsoft/apps/){.box}
+[Research Hub - includes research funding support and library of successful applications](https://universityofstandrews907.sharepoint.com/sites/ResearchatStAndrews){.box}
 
 </div>

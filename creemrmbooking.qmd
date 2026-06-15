@@ -4,8 +4,8 @@ title: "Room Booking"
 
 -   [Seminar Room (OBV:125)]{.underline} - Booking is on timetabling, please email Danielle/Stuart at maths-research-admin\@st-andrews.ac.uk
 
--   [Rm 111]{.underline} (Regina/Carls old office) - sign up sheet on door for now, will be added to booking system. Useful for taking Teams calls or meetings of 2 people.
+-   [Rm 111 & 106]{.underline} (Regina/Carls old office) - sign up sheet on door. Useful for taking Teams calls or meetings of 2 people.
 
--   [CREEM Hot Desk](https://resourcebooker.st-andrews.ac.uk)
+-   CREEM Hot Desk - booking no longer available. Please use Rm 111 or 116 for hot desking.
 
 -   [Boardroom](https://universityofstandrews907.sharepoint.com/:x:/r/sites/CREEM723-CREEMRoomBookings/Shared%20Documents/CREEM%20Room%20Bookings/Boardroom%20bookings%202026.xlsx?d=w074e39b109a94bd5a3ddaa9ced6c93b5&csf=1&web=1&e=H5aKiQ)
