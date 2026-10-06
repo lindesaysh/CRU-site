@@ -18,7 +18,7 @@
     "href": "index.html",
     "title": "Welcome to the CREEM-CRU Site",
     "section": "",
-    "text": "This is an internal website with useful information for CREEM-CRU staff.\nLast Update:\n##------ Tue Jun 16 16:08:45 2026 ------##\nDate of next CRU staff meeting: Tuesday 11th August 1130am\nDate of next Research Staff Forum: Wednesday 18th November 2026 11-1230, Parliament Hall"
+    "text": "This is an internal website with useful information for CREEM-CRU staff.\nLast Update:\n##------ Tue Oct  6 11:51:02 2026 ------##\nDate of next CRU staff meeting: xday xxth November xx:xx am\nDate of next Research Staff Forum: Wednesday 18th November 2026 11-1230, Parliament Hall"
   },
   {
     "objectID": "index.html#site-navigation",
@@ -32,7 +32,7 @@
     "href": "creemrmbooking.html",
     "title": "Room Booking",
     "section": "",
-    "text": "Seminar Room (OBV:125) - Booking is on timetabling, please email Danielle/Stuart at maths-research-admin@st-andrews.ac.uk\nRm 111 & 106 (Regina/Carls old office) - sign up sheet on door. Useful for taking Teams calls or meetings of 2 people.\nCREEM Hot Desk - booking no longer available. Please use Rm 111 or 116 for hot desking.\nBoardroom"
+    "text": "Seminar Room (OBV:125) - Booking is on timetabling, please email Danielle/Stuart at maths-research-admin@st-andrews.ac.uk\nRm 102 & 106 - sign up sheet on doors. Room 106 is useful for taking Teams calls or meetings of 2 people. Room 102 can take four people.\nCREEM Hot Desk - booking no longer available. Please use Rm 106 for hot desking or the CREEM hub (back of the seminar room) when available.\nBoardroom"
   },
   {
     "objectID": "CREEMInfo.html",
@@ -100,35 +100,35 @@
   {
     "objectID": "creempolicies.html",
     "href": "creempolicies.html",
-    "title": "CREEM Policies",
+    "title": "CREEM Policies and Processes",
     "section": "",
-    "text": "You can find the CREEM policy on consultancy here\nRemember to:\n\nnotify CREEM Director/Deputy for approval\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
+    "text": "You can find the CREEM process for consultancy here\nRemember to:\n\nnotify CREEM Director/Deputy for approval using this form\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
   },
   {
     "objectID": "creempolicies.html#consultancy",
     "href": "creempolicies.html#consultancy",
-    "title": "CREEM Policies",
+    "title": "CREEM Policies and Processes",
     "section": "",
-    "text": "You can find the CREEM policy on consultancy here\nRemember to:\n\nnotify CREEM Director/Deputy for approval\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
+    "text": "You can find the CREEM process for consultancy here\nRemember to:\n\nnotify CREEM Director/Deputy for approval using this form\nadd project to the next staff agenda\nfill in the project form to get a Toggl project."
   },
   {
     "objectID": "creempolicies.html#creem-travel-fund",
     "href": "creempolicies.html#creem-travel-fund",
-    "title": "CREEM Policies",
+    "title": "CREEM Policies and Processes",
     "section": "CREEM travel fund",
-    "text": "CREEM travel fund\nCREEM travel fund policy"
+    "text": "CREEM travel fund\nCREEM travel fund process"
   },
   {
     "objectID": "creempolicies.html#fec",
     "href": "creempolicies.html#fec",
-    "title": "CREEM Policies",
+    "title": "CREEM Policies and Processes",
     "section": "FEC+",
     "text": "FEC+\nProcesses for FEC+ and SALUND"
   },
   {
     "objectID": "creempolicies.html#creem-phd-scholarships",
     "href": "creempolicies.html#creem-phd-scholarships",
-    "title": "CREEM Policies",
+    "title": "CREEM Policies and Processes",
     "section": "CREEM PhD Scholarships",
     "text": "CREEM PhD Scholarships\nThe selection committee are:\n\nLen Thomas,\nDavid Borchers,\nTiago Marques,\nErica Ye\n\nSelection Criteria"
   },
@@ -158,14 +158,14 @@
     "href": "links.html",
     "title": "Useful Links",
     "section": "",
-    "text": "Worktribe — Budgets\nTrusted Research Tool — Research ethics form\nUTREC - Ethical funders application form\nResearch Ethics - Link to CREEM OneDrive folder with ethics information. Also, see Secondary Data README\n\n 📥 Download Costing Spreadsheet"
+    "text": "Worktribe — Budgets\nTrusted Research Tool — Research ethics form\nUTREC - Ethical funders application form\nResearch Ethics - Link to CREEM OneDrive folder with ethics information. Also, see Secondary Data README\nConsultancy Request Form\n\n 📥 Download Costing Spreadsheet"
   },
   {
     "objectID": "links.html#setting-up-a-new-project",
     "href": "links.html#setting-up-a-new-project",
     "title": "Useful Links",
     "section": "",
-    "text": "Worktribe — Budgets\nTrusted Research Tool — Research ethics form\nUTREC - Ethical funders application form\nResearch Ethics - Link to CREEM OneDrive folder with ethics information. Also, see Secondary Data README\n\n 📥 Download Costing Spreadsheet"
+    "text": "Worktribe — Budgets\nTrusted Research Tool — Research ethics form\nUTREC - Ethical funders application form\nResearch Ethics - Link to CREEM OneDrive folder with ethics information. Also, see Secondary Data README\nConsultancy Request Form\n\n 📥 Download Costing Spreadsheet"
   },
   {
     "objectID": "links.html#finance-management",
@@ -179,7 +179,7 @@
     "href": "links.html#travel",
     "title": "Useful Links",
     "section": "Travel",
-    "text": "Travel\n\nTravel Registration and Risk Assessment\nTravel Insurance\nOracle — Expenses\nCREEM travel fund policy\nCREEM travel budget request form"
+    "text": "Travel\n\nTravel Registration and Risk Assessment\nTravel Insurance\nOracle — Expenses\nCREEM travel fund process\nCREEM travel budget request form"
   },
   {
     "objectID": "links.html#toggl",
