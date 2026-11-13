@@ -9,7 +9,7 @@ title: "Useful Links"
 - [Trusted Research Tool](https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/) — Research ethics form
 - [UTREC](https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/) - Ethical funders application form
 - [Research Ethics](https://universityofstandrews907.sharepoint.com/:f:/r/sites/creem/Shared%20Documents/Ethics?csf=1&web=1&e=DD0o01) - Link to CREEM OneDrive folder with ethics information. Also, see [Secondary Data README](https://universityofstandrews907.sharepoint.com/:w:/r/sites/creem/Shared%20Documents/Ethics/CREEM%20Secondary%20Applications%20README.docx?d=w337b05c1a0ed4c2b80c9c4bf39f9f771&csf=1&web=1&e=46TSm7)
-- [Consultancy Request Form](https://forms.office.com/e/xG2hvKXGSC)
+- [Consultancy Request Form](https://forms.cloud.microsoft/e/ZS3pm9317n)
 
 <a class="btn btn-primary" href="files/Costing_Spreadsheet_21Nov24.xlsm" download>
   📥 Download Costing Spreadsheet
@@ -22,6 +22,10 @@ title: "Useful Links"
 - [Qlikview](https://www.st-andrews.ac.uk/business-intelligence/) — Finance dashboards
 - [Impact Funding](https://impact.wp.st-andrews.ac.uk/impact-funding/)
 
+## Toggl
+
+- [Toggl](https://track.toggl.com/projects/8673902/list)
+- [Project Form](https://forms.office.com/e/xG2hvKXGSC) - Toggl project setup form
 
 ## Travel
 - [Travel Registration and Risk Assessment](https://www.st-andrews.ac.uk/study-abroad/travel/travelra/home)
@@ -30,10 +34,6 @@ title: "Useful Links"
 - [CREEM travel fund process](https://universityofstandrews907.sharepoint.com/:b:/r/sites/creem/Shared%20Documents/Policies%20and%20processes/CREEM-funded%20travel.pdf?d=wd11f04d7f827489580fb5ba794f6a32c&csf=1&web=1&e=0lqWKx)
 - [CREEM travel budget request form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=yyZW-KgN00mqWGTvZ47wGo6r1_p0xURDogjb5FfuRaxURjMwSTI4S0xVUk4wTEY1S1RMRjAyQlVPVS4u)
 
-## Toggl
-
-- [Toggl](https://track.toggl.com/projects/8673902/list)
-- [Project Form](https://forms.office.com/e/xG2hvKXGSC) - Toggl project setup form
 
 ## General
 
