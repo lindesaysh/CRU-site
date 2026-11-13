@@ -16,7 +16,7 @@ flowchart TD
   G --> B
   D[CRU Costing Spreadsheet] --> B
   B --> E[Submit for Approval]
-  E --> F[RBD Quotation Letter]
+  E --> F[Request Quotation Letter]
 
   click A "https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/" "Go to TRT"
   click B "https://st-andrews.worktribe.com/index.jx" "Go to Worktribe"
@@ -38,14 +38,36 @@ flowchart TD
   class E success
 ```
 
+## Consultancy Project
+
+```{mermaid} 
+flowchart TD
+  A[CRU Consultancy Request Form] --> C
+  B[Notify St Andrews Innovation Joe Richards] --> C[Quotation letter]
+
+  click A "https://forms.cloud.microsoft/e/ZS3pm9317n" "Go to Form"
+  
+    %% 🎨 Define reusable styles (blue palette)
+  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff
+  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff
+  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff
+  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000
+  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff
+
+  %% Apply classes
+  class A accent
+```
+
+
 
 ## Project Application Successful
 
 ```{mermaid} 
 flowchart TD
   A[Notify success via Worktribe] --> B[Request Toggl Project]
-  B --> C[Ensure contracting underway]
-  C --> D[Apply for ethical approval if necessary]
+  A --> C[Ensure contracting underway]
+  A --> D[Apply for ethical approval if necessary]
+  C --> E[Check for Grant Code]
 
   click A "https://st-andrews.worktribe.com/index.jx" "Go to Worktribe"
   click B "https://forms.office.com/e/xG2hvKXGSC" "Go to Project Request Form"
@@ -60,4 +82,35 @@ flowchart TD
   %% Apply classes
   class A success
   class B accent
+  class D accent
+```
+
+
+## Project Completion
+
+```{mermaid} 
+flowchart TD
+  A[Project Complete] --> B[Archive]
+  A --> C[Finances]
+  B --> D[Add Report/Papers to Report Archive on CREEM OneDrive]
+  D --> E[Add Report to list of Reports this can be done earlier to ensure report number is kept]
+  B --> F[Archive project analysis on CFS. Check contract for data retention T&Cs]
+  C --> G[Request final invoice]
+  G --> H[Grant: Check all expenditure before Account closes]
+  G --> I[Consultancy: Arrange payment details for staff from St Andrews Innovation]
+
+click E "https://universityofstandrews907.sharepoint.com/:w:/s/creem/cQouPImejfadR5LDJ-wT4ypSEgUCDC1iJlc8a5VPgVJGQ36GrA" "Go to List"
+click D "https://universityofstandrews907.sharepoint.com/:f:/r/sites/creem/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fcreem%2FShared%20Documents%2FCREEM%2DCRU%2FReport%20archive&p=true&share=cgr0VOUmzfilR7pDC4zIhOuzEgUCImNfGma54bf0VMegzu2%2Drg" "Go to Folder"
+
+  %% 🎨 Define reusable styles (blue palette)
+  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff
+  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff
+  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff
+  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000
+  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff
+
+  %% Apply classes
+  class A success
+  class B accent
+  class C accent
 ```
