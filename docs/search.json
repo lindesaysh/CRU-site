@@ -18,7 +18,7 @@
     "href": "index.html",
     "title": "Welcome to the CREEM-CRU Site",
     "section": "",
-    "text": "This is an internal website with useful information for CREEM-CRU staff.\nLast Update:\n##------ Tue Oct  6 11:51:02 2026 ------##\nDate of next CRU staff meeting: xday xxth November xx:xx am\nDate of next Research Staff Forum: Wednesday 18th November 2026 11-1230, Parliament Hall"
+    "text": "This is an internal website with useful information for CREEM-CRU staff.\nLast Update:\n##------ Fri Nov 13 14:00:54 2026 ------##\nDate of next CRU staff meeting: Monday 23rd November 09:30 am\nDate of next Research Staff Forum: Wednesday 18th November 2026 11-1230, Parliament Hall"
   },
   {
     "objectID": "index.html#site-navigation",
@@ -32,7 +32,7 @@
     "href": "creemrmbooking.html",
     "title": "Room Booking",
     "section": "",
-    "text": "Seminar Room (OBV:125) - Booking is on timetabling, please email Danielle/Stuart at maths-research-admin@st-andrews.ac.uk\nRm 102 & 106 - sign up sheet on doors. Room 106 is useful for taking Teams calls or meetings of 2 people. Room 102 can take four people.\nCREEM Hot Desk - booking no longer available. Please use Rm 106 for hot desking or the CREEM hub (back of the seminar room) when available.\nBoardroom"
+    "text": "Seminar Room (OBV:125) - Booking is on timetabling, please email Danielle/Stuart at maths-research-admin@st-andrews.ac.uk\nRm 102 & 106 - sign up sheet on doors. Room 106 is useful for taking Teams calls or meetings of 2 people. Room 102 can take four people.\nCREEM Hot Desk - now available in Rm 202.\nBoardroom"
   },
   {
     "objectID": "CREEMInfo.html",
@@ -137,21 +137,35 @@
     "href": "flowchart.html",
     "title": "Project Flowcharts",
     "section": "",
-    "text": "Click on the boxes to go to the web links for each tool. The costing spreadsheet takes you to the help page where you can download it if needed.\n\n\n\n\n\nflowchart TD\n  A[Trusted Research Tool] --&gt; H[Check flags]\n  H --&gt; I[Upload TRT document to Worktribe]\n  I --&gt; B[Worktribe] \n  A --&gt; C[Ethical Funder]\n  C --&gt; G[Upload approval to Worktribe]\n  G --&gt; B\n  D[CRU Costing Spreadsheet] --&gt; B\n  B --&gt; E[Submit for Approval]\n  E --&gt; F[RBD Quotation Letter]\n\n  click A \"https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/\" \"Go to TRT\"\n  click B \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click C \"https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/\" \"Go to UTREC\"\n  click D \"costingtime.html\" \"Costing Information\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent\n  class B warning\n  class C accent\n  class D accent\n  class E success"
+    "text": "Click on the boxes to go to the web links for each tool. The costing spreadsheet takes you to the help page where you can download it if needed.\n\n\n\n\n\nflowchart TD\n  A[Trusted Research Tool] --&gt; H[Check flags]\n  H --&gt; I[Upload TRT document to Worktribe]\n  I --&gt; B[Worktribe] \n  A --&gt; C[Ethical Funder]\n  C --&gt; G[Upload approval to Worktribe]\n  G --&gt; B\n  D[CRU Costing Spreadsheet] --&gt; B\n  B --&gt; E[Submit for Approval]\n  E --&gt; F[Request Quotation Letter]\n\n  click A \"https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/\" \"Go to TRT\"\n  click B \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click C \"https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/\" \"Go to UTREC\"\n  click D \"costingtime.html\" \"Costing Information\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent\n  class B warning\n  class C accent\n  class D accent\n  class E success"
   },
   {
     "objectID": "flowchart.html#costingpreparing-a-project",
     "href": "flowchart.html#costingpreparing-a-project",
     "title": "Project Flowcharts",
     "section": "",
-    "text": "Click on the boxes to go to the web links for each tool. The costing spreadsheet takes you to the help page where you can download it if needed.\n\n\n\n\n\nflowchart TD\n  A[Trusted Research Tool] --&gt; H[Check flags]\n  H --&gt; I[Upload TRT document to Worktribe]\n  I --&gt; B[Worktribe] \n  A --&gt; C[Ethical Funder]\n  C --&gt; G[Upload approval to Worktribe]\n  G --&gt; B\n  D[CRU Costing Spreadsheet] --&gt; B\n  B --&gt; E[Submit for Approval]\n  E --&gt; F[RBD Quotation Letter]\n\n  click A \"https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/\" \"Go to TRT\"\n  click B \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click C \"https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/\" \"Go to UTREC\"\n  click D \"costingtime.html\" \"Costing Information\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent\n  class B warning\n  class C accent\n  class D accent\n  class E success"
+    "text": "Click on the boxes to go to the web links for each tool. The costing spreadsheet takes you to the help page where you can download it if needed.\n\n\n\n\n\nflowchart TD\n  A[Trusted Research Tool] --&gt; H[Check flags]\n  H --&gt; I[Upload TRT document to Worktribe]\n  I --&gt; B[Worktribe] \n  A --&gt; C[Ethical Funder]\n  C --&gt; G[Upload approval to Worktribe]\n  G --&gt; B\n  D[CRU Costing Spreadsheet] --&gt; B\n  B --&gt; E[Submit for Approval]\n  E --&gt; F[Request Quotation Letter]\n\n  click A \"https://www.st-andrews.ac.uk/research/integrity-ethics/governance/trusted-research/trusted-research---tool/\" \"Go to TRT\"\n  click B \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click C \"https://www.st-andrews.ac.uk/research/integrity-ethics/humans/applications/ethical-funder-application/\" \"Go to UTREC\"\n  click D \"costingtime.html\" \"Costing Information\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent\n  class B warning\n  class C accent\n  class D accent\n  class E success"
+  },
+  {
+    "objectID": "flowchart.html#consultancy-project",
+    "href": "flowchart.html#consultancy-project",
+    "title": "Project Flowcharts",
+    "section": "Consultancy Project",
+    "text": "Consultancy Project\n\n\n\n\n\nflowchart TD\n  A[CRU Consultancy Request Form] --&gt; C\n  B[Notify St Andrews Innovation Joe Richards] --&gt; C[Quotation letter]\n\n  click A \"https://forms.cloud.microsoft/e/ZS3pm9317n\" \"Go to Form\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A accent"
   },
   {
     "objectID": "flowchart.html#project-application-successful",
     "href": "flowchart.html#project-application-successful",
     "title": "Project Flowcharts",
     "section": "Project Application Successful",
-    "text": "Project Application Successful\n\n\n\n\n\nflowchart TD\n  A[Notify success via Worktribe] --&gt; B[Request Toggl Project]\n  B --&gt; C[Ensure contracting underway]\n  C --&gt; D[Apply for ethical approval if necessary]\n\n  click A \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click B \"https://forms.office.com/e/xG2hvKXGSC\" \"Go to Project Request Form\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A success\n  class B accent"
+    "text": "Project Application Successful\n\n\n\n\n\nflowchart TD\n  A[Notify success via Worktribe] --&gt; B[Request Toggl Project]\n  A --&gt; C[Ensure contracting underway]\n  A --&gt; D[Apply for ethical approval if necessary]\n  C --&gt; E[Check for Grant Code]\n\n  click A \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click B \"https://forms.office.com/e/xG2hvKXGSC\" \"Go to Project Request Form\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A success\n  class B accent\n  class D accent"
+  },
+  {
+    "objectID": "flowchart.html#project-completion",
+    "href": "flowchart.html#project-completion",
+    "title": "Project Flowcharts",
+    "section": "Project Completion",
+    "text": "Project Completion\n\n\n\n\n\nflowchart TD\n  A[Project Complete] --&gt; B[Archive]\n  A --&gt; C[Finances]\n  B --&gt; D[Add Report/Papers to Report Archive on CREEM OneDrive]\n  D --&gt; E[Add Report to list of Reports this can be done earlier to ensure report number is kept]\n  B --&gt; F[Archive project analysis on CFS. Check contract for data retention T&Cs]\n  C --&gt; G[Request final invoice]\n  G --&gt; H[Grant: Check all expenditure before Account closes]\n  G --&gt; I[Consultancy: Arrange payment details for staff from St Andrews Innovation]\n\nclick E \"https://universityofstandrews907.sharepoint.com/:w:/s/creem/cQouPImejfadR5LDJ-wT4ypSEgUCDC1iJlc8a5VPgVJGQ36GrA\" \"Go to List\"\nclick D \"https://universityofstandrews907.sharepoint.com/:f:/r/sites/creem/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2Fcreem%2FShared%20Documents%2FCREEM%2DCRU%2FReport%20archive&p=true&share=cgr0VOUmzfilR7pDC4zIhOuzEgUCImNfGma54bf0VMegzu2%2Drg\" \"Go to Folder\"\n\n  %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A success\n  class B accent\n  class C accent"
   },
   {
     "objectID": "links.html",
@@ -175,18 +189,18 @@
     "text": "Finance Management\n\nWorktribe — Budgets\nQlikview — Finance dashboards\nImpact Funding"
   },
   {
-    "objectID": "links.html#travel",
-    "href": "links.html#travel",
-    "title": "Useful Links",
-    "section": "Travel",
-    "text": "Travel\n\nTravel Registration and Risk Assessment\nTravel Insurance\nOracle — Expenses\nCREEM travel fund process\nCREEM travel budget request form"
-  },
-  {
     "objectID": "links.html#toggl",
     "href": "links.html#toggl",
     "title": "Useful Links",
     "section": "Toggl",
     "text": "Toggl\n\nToggl\nProject Form - Toggl project setup form"
+  },
+  {
+    "objectID": "links.html#travel",
+    "href": "links.html#travel",
+    "title": "Useful Links",
+    "section": "Travel",
+    "text": "Travel\n\nTravel Registration and Risk Assessment\nTravel Insurance\nOracle — Expenses\nCREEM travel fund process\nCREEM travel budget request form"
   },
   {
     "objectID": "links.html#general",
