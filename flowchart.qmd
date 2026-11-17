@@ -68,6 +68,10 @@ flowchart TD
   A --> C[Ensure contracting underway]
   A --> D[Apply for ethical approval if necessary]
   C --> E[Check for Grant Code]
+  B --> F[Toggl project created]
+  F --> G[PI and staff check Toggl allocation against final contract budged]
+  E --> G
+  H[Extension or amendment agreed] --> G
 
   click A "https://st-andrews.worktribe.com/index.jx" "Go to Worktribe"
   click B "https://forms.office.com/e/xG2hvKXGSC" "Go to Project Request Form"
@@ -83,6 +87,7 @@ flowchart TD
   class A success
   class B accent
   class D accent
+  class H success
 ```
 
 
