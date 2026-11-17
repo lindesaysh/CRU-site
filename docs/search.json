@@ -18,7 +18,7 @@
     "href": "index.html",
     "title": "Welcome to the CREEM-CRU Site",
     "section": "",
-    "text": "This is an internal website with useful information for CREEM-CRU staff.\nLast Update:\n##------ Fri Nov 13 14:00:54 2026 ------##\nDate of next CRU staff meeting: Monday 23rd November 09:30 am\nDate of next Research Staff Forum: Wednesday 18th November 2026 11-1230, Parliament Hall"
+    "text": "This is an internal website with useful information for CREEM-CRU staff.\nLast Update:\n##------ Tue Nov 17 11:43:34 2026 ------##\nDate of next CRU staff meeting: Monday 23rd November 09:30 am\nDate of next Research Staff Forum: Wednesday 18th November 2026 11-1230, Parliament Hall"
   },
   {
     "objectID": "index.html#site-navigation",
@@ -158,7 +158,7 @@
     "href": "flowchart.html#project-application-successful",
     "title": "Project Flowcharts",
     "section": "Project Application Successful",
-    "text": "Project Application Successful\n\n\n\n\n\nflowchart TD\n  A[Notify success via Worktribe] --&gt; B[Request Toggl Project]\n  A --&gt; C[Ensure contracting underway]\n  A --&gt; D[Apply for ethical approval if necessary]\n  C --&gt; E[Check for Grant Code]\n\n  click A \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click B \"https://forms.office.com/e/xG2hvKXGSC\" \"Go to Project Request Form\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A success\n  class B accent\n  class D accent"
+    "text": "Project Application Successful\n\n\n\n\n\nflowchart TD\n  A[Notify success via Worktribe] --&gt; B[Request Toggl Project]\n  A --&gt; C[Ensure contracting underway]\n  A --&gt; D[Apply for ethical approval if necessary]\n  C --&gt; E[Check for Grant Code]\n  B --&gt; F[Toggl project created]\n  F --&gt; G[PI and staff check Toggl allocation against final contract budged]\n  E --&gt; G\n  H[Extension or amendment agreed] --&gt; G\n\n  click A \"https://st-andrews.worktribe.com/index.jx\" \"Go to Worktribe\"\n  click B \"https://forms.office.com/e/xG2hvKXGSC\" \"Go to Project Request Form\"\n  \n    %% 🎨 Define reusable styles (blue palette)\n  classDef accent fill:#2563eb,stroke:#1e3a8a,stroke-width:2px,color:#ffffff\n  classDef secondary fill:#3b82f6,stroke:#1e40af,stroke-width:2px,color:#ffffff\n  classDef success fill:#10b981,stroke:#065f46,stroke-width:2px,color:#ffffff\n  classDef warning fill:#f59e0b,stroke:#b45309,stroke-width:2px,color:#000000\n  classDef danger fill:#ef4444,stroke:#7f1d1d,stroke-width:2px,color:#ffffff\n\n  %% Apply classes\n  class A success\n  class B accent\n  class D accent\n  class H success"
   },
   {
     "objectID": "flowchart.html#project-completion",

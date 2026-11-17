@@ -253,6 +253,10 @@ ul.task-list li input[type="checkbox"] {
   A --&gt; C[Ensure contracting underway]
   A --&gt; D[Apply for ethical approval if necessary]
   C --&gt; E[Check for Grant Code]
+  B --&gt; F[Toggl project created]
+  F --&gt; G[PI and staff check Toggl allocation against final contract budged]
+  E --&gt; G
+  H[Extension or amendment agreed] --&gt; G
 
   click A "https://st-andrews.worktribe.com/index.jx" "Go to Worktribe"
   click B "https://forms.office.com/e/xG2hvKXGSC" "Go to Project Request Form"
@@ -268,6 +272,7 @@ ul.task-list li input[type="checkbox"] {
   class A success
   class B accent
   class D accent
+  class H success
 </pre>
 </div>
 <p></p></figure><p></p>
