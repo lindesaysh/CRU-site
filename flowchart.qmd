@@ -69,7 +69,7 @@ flowchart TD
   A --> D[Apply for ethical approval if necessary]
   C --> E[Check for Grant Code]
   B --> F[Toggl project created]
-  F --> G[PI and staff check Toggl allocation against final contract budged]
+  F --> G[PI and staff check Toggl allocation against final contract budget]
   E --> G
   H[Extension or amendment agreed] --> G
 
